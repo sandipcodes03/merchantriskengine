@@ -1,0 +1,29 @@
+[
+  {
+    "merchant_url": "https://zylotechindia.online/",
+    "domain": "zylotechindia.online",
+    "scan_timestamp": "2026-05-31T16:01:39.272177+00:00",
+    "page_title": "ZYLOTECH INDIA PRIVATE LIMITED - Home",
+    "overall_rating": "LOW RISK",
+    "composite_score": 4,
+    "summary": "Detected 2 finding(s) across 2 category(ies): Domain Reputation, External Reputation. Severity — Critical: 0, High: 1, Medium: 0, Low: 1. Score: 4/~25.",
+    "findings": [
+      {
+        "detected_element": "Domain TLD: .online",
+        "matched_evidence": "Domain 'zylotechindia.online' uses high-abuse TLD '.online'",
+        "rule_triggered": "R01-SUSPICIOUS_TLD",
+        "risk_category": "Domain Reputation",
+        "severity": "High",
+        "rationale": "TLDs like .online are heavily associated with spam, phishing, and fraud."
+      },
+      {
+        "detected_element": "External search skipped for zylotechindia.online",
+        "matched_evidence": "ANTHROPIC_API_KEY not set in .env",
+        "rule_triggered": "EXT-SEARCH-SKIPPED",
+        "risk_category": "External Reputation",
+        "severity": "Low",
+        "rationale": "Add ANTHROPIC_API_KEY to .env to enable live web-search correlation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "merchant_url": "https://zylotechindia.online/",
+    "domain": "zylotechindia.online",
+    "scan_timestamp": "2026-05-31T22:29:46.496627+00:00",
+    "page_title": "ZYLOTECH INDIA PRIVATE LIMITED - Home",
+    "overall_rating": "LOW RISK",
+    "composite_score": 3,
+    "summary": "Detected 1 finding(s) across 1 category(ies): Domain Reputation. Severity — Critical: 0, High: 1, Medium: 0, Low: 0. Score: 3/~25.",
+    "findings": [
+      {
+        "detected_element": "Domain TLD: .online",
+        "matched_evidence": "Domain 'zylotechindia.online' uses high-abuse TLD '.online'",
+        "rule_triggered": "R01-SUSPICIOUS_TLD",
+        "risk_category": "Domain Reputation",
+        "severity": "High",
+        "rationale": "TLDs like .online are heavily associated with spam, phishing, and fraud."
+      }
+    ]
+  }
+]
